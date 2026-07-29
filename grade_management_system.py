@@ -1,7 +1,7 @@
 # Grade Book - Student Management System
 # CloudExify Python Internship 2026 - Month 1 Project 2
-# Made by: [Your Name]
-# Reg No: CX-2026-XXXX
+# Made by: [SYEDA RIDA FATIMA]
+# Reg No: CX-INT-2026-PY-0362
 #
 # This program lets a teacher keep track of student grades for 5 subjects,
 # see class rankings, search for a student, fix a wrong grade, and save
