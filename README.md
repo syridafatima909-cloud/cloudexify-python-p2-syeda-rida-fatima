@@ -1,7 +1,7 @@
 # Grade Book - Student Management System
 
-**Name:** [Your Name]
-**Registration No:** CX-2026-XXXX
+Name: [SYEDA RIDA FATIMA]
+Registration No: CX-INT-2026-PY-0362
 
 ## Description
 A command-line Python application for managing student grades across 5
